@@ -1,0 +1,14 @@
+# Saks og Kam AS
+
+- Bransje: Frisering og barbering
+- Sted: Kopervik
+- E-post: post@saksogkam.no
+- Telefon: 929 11 928
+
+## Tjenester
+
+- Klipp og frisering: Hårklipp og frisering i salongen vår i Kopervik.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
